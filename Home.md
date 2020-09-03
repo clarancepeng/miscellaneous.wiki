@@ -1,2 +1,25 @@
 Welcome to the miscellaneous wiki!
 1. [Solarflare ef_vi](https://github.com/clarancepeng/miscellaneous/blob/master/ef_vi_receive.h)
+
+***
+
+   onload test
+   * Capture the packet
+***
+
+     ./efsink -d p3p1 udp:239.1.1.3:51001 udp:239.1.1.3:51002 udp:239.1.1.3:51003
+   * server side
+
+***
+
+     onload --profile=latency-best taskset -c 1 ./sfnt-pingpong --maxms=10000 --affinity 1,1
+   * client
+
+***
+
+     onload --profile=latency-best taskset -c 1 ./sfnt-pingpong --maxms=10000 --affinity 1,1 udp 127.0.0.1
+2. tcpdump Usage
+  *  tcpdump -i p3p1
+  *  tcpdump -Xvnlps0 -i p3p1
+  *  tcpdump -Xvnlps0 -i p3p1 udp dst port 51004
+  *  tcpdump -Xvnlps0 -i p3p1 udp src port 51004
