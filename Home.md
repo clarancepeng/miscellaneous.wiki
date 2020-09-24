@@ -23,3 +23,6 @@ Welcome to the miscellaneous wiki!
   *  tcpdump -Xvnlps0 -i p3p1
   *  tcpdump -Xvnlps0 -i p3p1 udp dst port 51004
   *  tcpdump -Xvnlps0 -i p3p1 udp src port 51004
+
+3. hkex listed securities
+https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx
