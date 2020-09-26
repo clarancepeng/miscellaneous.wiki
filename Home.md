@@ -26,3 +26,6 @@ Welcome to the miscellaneous wiki!
 
 3. hkex listed securities
 https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSecurities.xlsx
+
+4. cubic spline
+https://people.math.sc.edu/Burkardt/cpp_src/spline/spline.html
