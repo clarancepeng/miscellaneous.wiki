@@ -29,3 +29,7 @@ https://www.hkex.com.hk/eng/services/trading/securities/securitieslists/ListOfSe
 
 4. cubic spline
 https://people.math.sc.edu/Burkardt/cpp_src/spline/spline.html
+
+5. kill process in linux
+echo $(ps aux | grep 'zabbix' | awk '{print $2}')
+kill $(ps aux | grep 'zabbix' | awk '{print $2}')
