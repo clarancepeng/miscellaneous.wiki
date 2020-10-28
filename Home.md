@@ -33,3 +33,6 @@ https://people.math.sc.edu/Burkardt/cpp_src/spline/spline.html
 5. kill process in linux
 echo $(ps aux | grep 'zabbix' | awk '{print $2}')
 kill $(ps aux | grep 'zabbix' | awk '{print $2}')
+
+6. Websocket Client(Jetty)
+https://www.eclipse.org/jetty/documentation/current/jetty-websocket-client-api.html
