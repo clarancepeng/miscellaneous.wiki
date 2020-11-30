@@ -36,3 +36,14 @@ kill $(ps aux | grep 'zabbix' | awk '{print $2}')
 
 6. Websocket Client(Jetty)
 https://www.eclipse.org/jetty/documentation/current/jetty-websocket-client-api.html
+
+7. US Stocks Lists
+NASDAQ
+
+https://old.nasdaq.com/screening/companies-by-name.aspx?letter=0&exchange=nasdaq&render=download
+AMEX
+
+https://old.nasdaq.com/screening/companies-by-name.aspx?letter=0&exchange=amex&render=download
+NYSE
+
+https://old.nasdaq.com/screening/companies-by-name.aspx?letter=0&exchange=nyse&render=download
