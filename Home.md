@@ -44,3 +44,6 @@ https://www.eclipse.org/jetty/documentation/current/jetty-websocket-client-api.h
 ### https://old.nasdaq.com/screening/companies-by-name.aspx?letter=0&exchange=amex&render=download
 * NYSE
 ### https://old.nasdaq.com/screening/companies-by-name.aspx?letter=0&exchange=nyse&render=download
+
+6. China-Hongkong Stock Connect
+### https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks/View-All-Eligible-Securities?sc_lang=en
