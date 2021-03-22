@@ -47,3 +47,6 @@ https://www.eclipse.org/jetty/documentation/current/jetty-websocket-client-api.h
 
 6. China-Hongkong Stock Connect
 ### https://www.hkex.com.hk/Mutual-Market/Stock-Connect/Eligible-Stocks/View-All-Eligible-Securities?sc_lang=en
+
+7. github 10054
+### git config http.sslVerify "false"
