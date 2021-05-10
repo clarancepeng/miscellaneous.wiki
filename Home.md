@@ -50,3 +50,6 @@ https://www.eclipse.org/jetty/documentation/current/jetty-websocket-client-api.h
 
 7. github 10054
 ### git config http.sslVerify "false"
+
+8. mmap example
+https://linuxhint.com/using_mmap_function_linux/
